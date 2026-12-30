@@ -1,0 +1,1 @@
+Oficjalne instalatory aplikacji FlotaAuto. 
